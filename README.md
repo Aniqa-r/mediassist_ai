@@ -6,13 +6,7 @@
 
 **Course:** Deep Natural Language Processing (DNLP) | DSAL3573  
 **University:** University of Central Punjab — BS Data Science  
-**Submitted To:** Zishan Hussain Chuhan  
 
-| Member | Roll No |
-|--------|---------|
-| Hafiz M Abdullah | L1F23BSDS0002 |
-| Syeda Aniqa Hammad Rizvi | L1F23BSDS0010 |
-| Muaaz Asif Khan | L1F23BSDS0018 |
 
 ---
 
