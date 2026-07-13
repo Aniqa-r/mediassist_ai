@@ -1,0 +1,13 @@
+Metric,Value
+Total Samples,608
+Unique Disease Classes,29
+Avg Raw Word Count,10.44
+Avg Cleaned Word Count,7.53
+Min Word Count,7
+Max Word Count,16
+Vocabulary Size (cleaned),356
+Total Tokens (cleaned),4581
+Train Samples (80%),486
+Test Samples (20%),122
+Most Frequent Class,Bronchitis (25)
+Least Frequent Class,Dengue Fever (10)

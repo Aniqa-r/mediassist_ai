@@ -1,0 +1,51 @@
+# MediAssist AI — Requirements
+# Deep Natural Language Processing (DNLP) | DSAL3573
+# University of Central Punjab
+
+# ── UI / Frontend ──────────────────────────────────────────────────────────────
+streamlit
+
+# ── Agent Workflow ─────────────────────────────────────────────────────────────
+langgraph
+langchain
+langchain-core
+
+# ── LLM ───────────────────────────────────────────────────────────────────────
+groq
+
+# ── RAG / Embeddings ──────────────────────────────────────────────────────────
+sentence-transformers
+
+# ── Vector Database ───────────────────────────────────────────────────────────
+faiss-cpu
+
+# ── NLP Preprocessing ─────────────────────────────────────────────────────────
+spacy
+# After install, run: python -m spacy download en_core_web_sm
+
+# ── Text Classification (Baseline) ────────────────────────────────────────────
+scikit-learn
+
+# ── Deep Classifier (BERT) ────────────────────────────────────────────────────
+transformers
+torch
+tokenizers
+
+# ── Evaluation ────────────────────────────────────────────────────────────────
+rouge-score
+
+# ── Data Handling & EDA ───────────────────────────────────────────────────────
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+
+# ── Datasets ──────────────────────────────────────────────────────────────────
+datasets           # Hugging Face datasets hub
+kaggle             # Kaggle API for dataset download
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv
+tqdm
+joblib

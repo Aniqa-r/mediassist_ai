@@ -1,0 +1,609 @@
+text,label
+"Cough that wont go away, slight fever, fatigue, and tightness.",Bronchitis
+"Experiencing severe body runny nose, sore throat, and a temperature of 39C.",Influenza
+"Cyclic fever with muscle pain, and fatigue after travel to tropical region.",Malaria
+"Persistent cough, fever over 38.5C, chest pain, and of breath for a week.",Pneumonia
+"Weakness, pallor, rapid heartbeat, headache, shortness of breath.",Anemia
+"Cyclic fever with shivering, muscle and fatigue after travel to tropical region.",Malaria
+"Yellow skin, fatigue, loss of appetite, and right-sided pain.",Hepatitis B
+"I need to urinate very it burns, and my urine smells bad.",Urinary Tract Infection
+"Severe cough with green sputum, high fever, and feel very breathless.",Pneumonia
+"Persistent cough, fever over 38.5C, chest pain, and shortness of breath for a week.",Pneumonia
+"Frequent headaches, nosebleeds, and feeling flushed with chest",Hypertension
+"Intense joint pain in the big toe, warmth, and tenderness.",Gout
+"fever every 48 hours, chills, vomiting, and extreme tiredness.",Malaria
+"Headaches at the of the head, dizziness, blurred vision, and shortness of breath.",Hypertension
+"Intermittent fever with rigors, sweating, and body aches.",Malaria
+"Feeling hopeless, loss of pleasure in activities, fatigue, and difficulty concentrating.",Depression
+"Excruciating back pain, painful urination, nausea, and vomiting.",Kidney Stones
+"Feeling cold all the weight gain, hair loss, and depression.",Hypothyroidism
+"Stomach pain, nausea, vomiting, and feeling of fullness after small meals.",Gastritis
+"Red scaly patches the skin, itching, dry cracked skin, and nail changes.",Psoriasis
+"Sustained high fever over a week, abdominal pain, diarrhea, and rose spots on skin.",Typhoid Fever
+"Squeezing chest pain, difficulty breathing, nausea, and dizziness.",Heart Attack
+"Difficulty breathing, shaking chills, high temperature, and coughing mucus.",Pneumonia
+"Chronic cough, shortness of breath, and wheezing especially in cold air.",Asthma
+I have been coughing up yellow mucus for over week with a sore chest.,Bronchitis
+"Knee pain worsening with activity, joint stiffness, and reduced range of motion.",Osteoarthritis
+"I have had a fever, body aches, chills, and a cough for three days.",Influenza
+"Low mood for weeks, insomnia, loss of appetite, fatigue, and withdrawal.",Depression
+"High fever, productive with yellow phlegm, and chest pain when breathing.",Pneumonia
+"Chest tightness, cold sweat, shortness of breath, pain in left shoulder.",Heart Attack
+"Recurrent headaches, pounding the chest, and blurred vision.",Hypertension
+"Persistent cough, fever over 38.5C, chest pain, and shortness of breath for a",Pneumonia
+"Frequent excessive thirst, numbness in feet, and blurred vision.",Type 2 Diabetes
+"Fever, dry cough, body aches, and difficulty breathing four days.",COVID-19
+"Recurring episodes of uncontrolled shaking, loss of consciousness, and",Epilepsy
+"Jaundice, dark colored urine, clay-colored stools, and fatigue.",Hepatitis B
+"Eye redness, discharge, and crusting along eyelid margins.",Conjunctivitis
+"Pounding headache, sensitivity to light and sound, lasting 8 hours.",Migraine
+I have been coughing up yellow mucus for over a week with a sore chest.,Bronchitis
+"Fever that comes and goes, chills, nausea, and joint pain.",Malaria
+"Sore throat, nasal mild cough, and headache since yesterday.",Upper Respiratory Infection
+"Episodes breathing difficulty, wheezing, and chest pressure triggered by dust.",Asthma
+"Recurring episodes of wheezing, chest tightness, and breathing at night.",Asthma
+"Sharp pain in the side and back, frequent and blood in urine.",Kidney Stones
+"Frequent urination, excessive thirst, numbness in feet, blurred vision.",Type 2 Diabetes
+"Excessive thirst, frequent urination, blurred vision, and slow healing",Type 2 Diabetes
+"Red irritated eyes with discharge, swollen eyelids, and burning",Conjunctivitis
+"Chronic stiffness, cracking sounds, and pain in weight-bearing joints.",Osteoarthritis
+"Fever, dry cough, body aches, and difficulty breathing for four days.",COVID-19
+"Thick skin patches with silver scales, itching, and cracked skin.",Psoriasis
+"Severe cough with green sputum, high fever, and I feel very breathless.",Pneumonia
+"I have had a persistent dry cough, mild fever, and for five days.",COVID-19
+"Knee pain with activity, joint stiffness, and reduced range of motion.",Osteoarthritis
+"Pink eyes, yellow crusty eyelids in the morning, and itching.",Conjunctivitis
+"Joint pain and in the knees and hips, worse after activity and in the",Osteoarthritis
+"Yellow skin, fatigue, loss of appetite, and right-sided abdominal pain.",Hepatitis B
+"weight loss, increased hunger, frequent urination, and fatigue.",Type 2 Diabetes
+"Red scaly patches on the skin, itching, dry cracked skin, and nail",Psoriasis
+"Severe pressure, nausea, sweating, and pain spreading to jaw and left arm.",Heart Attack
+"Sudden chest pain radiating to the arm, shortness of breath, and cold sweat.",Heart Attack
+"Depression, unexplained weight gain, cold hands and feet, and hair thinning.",Hypothyroidism
+"Chronic dry cough, shortness of breath, and wheezing especially cold air.",Asthma
+"High fever, relative bradycardia, abdominal tenderness, and constipation.",Typhoid Fever
+"Excessive thirst, frequent blurred vision, and slow healing wounds.",Type 2 Diabetes
+"Intermittent fever with rigors, sweating, headache, body aches.",Malaria
+"sadness, loss of interest, fatigue, changes in appetite, and sleep disturbance.",Depression
+"Mild cold symptoms: runny nose, sneezing, light cough, no fever.",Upper Respiratory Infection
+Repetitive episodes with muscle stiffness and temporary disorientation.,Epilepsy
+"Recurring episodes of fever with sweating, headache, and nausea.",Malaria
+"Slowed metabolism, weight gain, fatigue, and puffy face.",Hypothyroidism
+"Joint pain and stiffness the knees and hips, worse after activity and the morning.",Osteoarthritis
+"Frequent headaches, nosebleeds, and feeling flushed with chest discomfort.",Hypertension
+"Chest pain on breathing, fever, cough with mucus, and extreme fatigue.",Pneumonia
+"Weakness, dizziness, pale skin, cold and rapid heartbeat.",Anemia
+"Persistent sadness, loss of fatigue, changes in appetite, and sleep disturbance.",Depression
+"Sudden onset of headache, muscle pain, and fatigue since yesterday.",Influenza
+"Persistent worry, restlessness, heart palpitations, sweating, and difficulty",Anxiety Disorder
+"Severe chest pressure, nausea, sweating, and pain to jaw and left arm.",Heart Attack
+"Burning when passing urine, lower back pain, and frequent urination.",Urinary Tract Infection
+"Step-wise rising fever, of appetite, stomach pain, and fatigue for ten days.",Typhoid Fever
+"Burning pain in the upper abdomen, nausea, and loss of appetite.",Gastritis
+"Sharp pain in the side and back, frequent urination, and blood in urine.",Kidney Stones
+"Big toe pain that is excruciating, swollen, red, and warm touch.",Gout
+"Frequent urination, excessive numbness in feet, and blurred vision.",Type 2 Diabetes
+"weight gain, extreme fatigue, cold intolerance, and dry skin.",Hypothyroidism
+"I am always thirsty, urinate frequently, feel tired, and have tingling in my feet.",Type 2 Diabetes
+"Episodes of breathing difficulty, wheezing, and chest pressure triggered dust.",Asthma
+"Yellow and eyes, nausea, fatigue, and right upper abdominal discomfort.",Hepatitis B
+"Persistent cough lasting more three weeks, blood in sputum, night sweats, and weight loss.",Tuberculosis
+"Difficulty breathing, shaking chills, high temperature, and coughing up",Pneumonia
+"Shortness of breath, mild fever, muscle aches, headache for three days.",COVID-19
+"Sadness, worthlessness, sleep problems, fatigue, and loss of interest in hobbies.",Depression
+"Excessive thirst, frequent urination, blurred vision, and slow healing wounds.",Type 2 Diabetes
+"High fever, productive cough with yellow phlegm, and chest pain when breathing.",Pneumonia
+"Acute attack of joint pain in foot, redness, swelling, and extreme tenderness.",Gout
+"Persistent feeling of emptiness, difficulty sleeping, lack of energy, and concentration.",Depression
+"Step-wise rising fever, loss of stomach pain, and fatigue for ten days.",Typhoid Fever
+"Congestion, sneezing, mild and throat irritation for three days.",Upper Respiratory Infection
+"Persistent fear and worry, restlessness, fatigue, and muscle tension.",Anxiety Disorder
+"Knee worsening with activity, joint stiffness, and reduced range of motion.",Osteoarthritis
+"Frequent headaches, nosebleeds, feeling flushed with chest discomfort.",Hypertension
+"Unexplained weight loss, increased hunger, frequent urination, fatigue.",Type 2 Diabetes
+"Experiencing severe aches, runny nose, sore throat, and a temperature of 39C.",Influenza
+"that wont go away, slight fever, fatigue, and chest tightness.",Bronchitis
+"Severe cough with green sputum, high fever, and I very breathless.",Pneumonia
+"Chest pain on fever, cough with mucus, and extreme fatigue.",Pneumonia
+"Step-wise rising fever, loss of appetite, pain, and fatigue for ten days.",Typhoid Fever
+"lower right abdominal pain, fever, loss of appetite, and vomiting.",Appendicitis
+"Yellow skin and eyes, nausea, fatigue, and upper abdominal discomfort.",Hepatitis B
+"Persistent cough, over 38.5C, chest pain, and shortness of breath for a week.",Pneumonia
+"headache with aura, nausea, vomiting, and sensitivity to light.",Migraine
+"Burning when passing urine, lower back pain, and urination.",Urinary Tract Infection
+"Headaches at the back the head, dizziness, blurred vision, and shortness of breath.",Hypertension
+"Red eyes, discharge eyes, itching, and increased tearing.",Conjunctivitis
+"Burning sensation when urinating, frequent urge to urinate, cloudy urine.",Urinary Tract Infection
+"Severe chest pressure, nausea, sweating, and pain spreading to jaw and left arm.",Heart Attack
+Severe colicky pain radiating to the lower abdomen and blood in urine.,Kidney Stones
+"Sharp pain in side and back, frequent urination, and blood in urine.",Kidney Stones
+"Long-term cough with bloody fever, fatigue, and weight loss.",Tuberculosis
+"Night weight loss, persistent productive cough, and loss of appetite.",Tuberculosis
+"Fatigue, pale nails and skin, of breath, and frequent headaches.",Anemia
+"Recurring episodes of fever with chills, sweating, headache, and nausea.",Malaria
+"Jaundice, fatigue, dark urine, abdominal pain, and loss of appetite.",Hepatitis B
+"Chronic dry cough, shortness of breath, and wheezing especially in cold air.",Asthma
+"Sudden onset of joint swelling and pain in the big toe, worse at night.",Gout
+"Chronic fever in the evenings, excessive night sweating, and fatigue.",Tuberculosis
+"Experiencing severe body aches, runny nose, sore throat, and a temperature of 39C.",Influenza
+"Unexplained loss, coughing blood, chest pain, and prolonged fever.",Tuberculosis
+"headache, vomiting, sensitivity to light and sound, lasting 8 hours.",Migraine
+"Always hungry, thirsty, fatigued, and frequent urination for several",Type 2 Diabetes
+"Recurrent headaches, pounding in the chest, and blurred vision.",Hypertension
+"Feeling cold all the time, weight gain, hair loss, and depression.",Hypothyroidism
+"Severe one-sided headache, nausea, blurred vision, and light sensitivity.",Migraine
+"Severe cough green sputum, high fever, and I feel very breathless.",Pneumonia
+"Cyclic fever with shivering, muscle pain, and fatigue after travel to tropical region.",Malaria
+"Fatigue, pale nails and skin, shortness of breath, frequent headaches.",Anemia
+"Chronic plaque-like red skin patches on elbows, knees, and scalp.",Psoriasis
+"pain worsening with activity, joint stiffness, and reduced range of motion.",Osteoarthritis
+"Fever that comes goes, chills, nausea, and joint pain.",Malaria
+"Difficulty breathing, shaking high temperature, and coughing up mucus.",Pneumonia
+"Persistent cough with mucus, mild fever, and discomfort for ten days.",Bronchitis
+"Persistent headache, dizziness, and vision problems over weeks.",Hypertension
+"High fever, productive cough with yellow phlegm, and chest when breathing.",Pneumonia
+"I feel with a high temperature, shivering, and a persistent cough.",Influenza
+"Unexplained weight loss, coughing chest pain, and prolonged fever.",Tuberculosis
+"Weakness, dizziness, pale skin, cold extremities, and heartbeat.",Anemia
+"Chest pain on breathing, fever, cough with mucus, and fatigue.",Pneumonia
+"Chronic red scaly skin patches on elbows, knees, and scalp.",Psoriasis
+"Recurring episodes of wheezing, chest tightness, and difficulty breathing night.",Asthma
+"Racing thoughts, nervousness, heart racing, dizziness, and sleep",Anxiety Disorder
+"Stomach pain, nausea, vomiting, and feeling of after small meals.",Gastritis
+"Persistent cough, high temperature, fatigue, and I recently lost my sense of smell.",COVID-19
+"I have had a high fever, body aches, chills, and a dry cough for three days.",Influenza
+"Fatigue, weight gain, dry skin, and sensitivity to cold.",Hypothyroidism
+"Long-term with bloody sputum, fever, fatigue, and weight loss.",Tuberculosis
+"one-sided headache, nausea, blurred vision, and light sensitivity.",Migraine
+"Unilateral throbbing head pain with nausea, aura, and photophobia.",Migraine
+"Sudden severe pain, redness, and swelling in the big toe, especially at night.",Gout
+"Sharp pain in the side and back, frequent urination, and blood urine.",Kidney Stones
+"I have had a persistent dry cough, mild fever, and fatigue for five",COVID-19
+"Sudden onset of joint swelling and pain the big toe, worse at night.",Gout
+"Recurring episodes of wheezing, chest tightness, and difficulty breathing at night.",Asthma
+"Chest pain breathing, fever, cough with mucus, and extreme fatigue.",Pneumonia
+Repetitive seizure episodes with muscle stiffness and temporary,Epilepsy
+"Weakness, pallor, rapid heartbeat, headache, and shortness of breath.",Anemia
+"Fever started two ago along with joint pain, sneezing, and loss of appetite.",Influenza
+"Episodes of staring blankly, brief loss of awareness, and movements.",Epilepsy
+"Sudden sharp pain starting around the navel moving to lower right abdomen, fever, nausea.",Appendicitis
+"Persistent cough lasting than three weeks, blood in sputum, night sweats, and weight loss.",Tuberculosis
+"Headaches at the back of the head, dizziness, blurred vision, and shortness of breath.",Hypertension
+"Severe lower right abdominal pain, fever, loss of appetite, and vomiting.",Appendicitis
+"Recurrent seizures, temporary confusion, and uncontrolled jerking movements.",Epilepsy
+"Persistent feeling of emptiness, difficulty sleeping, lack of energy, and poor concentration.",Depression
+"Right iliac fossa pain, fever, nausea, and tenderness on palpation.",Appendicitis
+"Upper discomfort, belching, nausea, and burning sensation in stomach.",Gastritis
+"Joint and swelling in fingers and wrists, worse in the morning, and fatigue.",Rheumatoid Arthritis
+"Upper abdominal discomfort, belching, nausea, and burning in stomach.",Gastritis
+"Sudden high fever, severe headache, pain behind rash, and joint pain.",Dengue Fever
+"Sore throat, discharge, mild cough, and headache since yesterday.",Upper Respiratory Infection
+"Constant worry, panic attacks, shortness of breath, trouble sleeping.",Anxiety Disorder
+"I have a stuffy nose, mild fever, coughing, and watery eyes.",Upper Respiratory Infection
+"Persistent with mucus, mild fever, and chest discomfort for ten days.",Bronchitis
+"Low mood for weeks, loss of appetite, fatigue, and social withdrawal.",Depression
+"Cough wont go away, slight fever, fatigue, and chest tightness.",Bronchitis
+"Frequent urination, excessive thirst, numbness in feet, and blurred vision.",Type 2 Diabetes
+"Depression, unexplained gain, cold hands and feet, and hair thinning.",Hypothyroidism
+"Big toe pain that is excruciating, swollen, red, warm to touch.",Gout
+"Yellow skin and eyes, nausea, fatigue, and right abdominal discomfort.",Hepatitis B
+"I need to urinate very often, it burns, and my urine smells",Urinary Tract Infection
+"Stomach ache after eating, nausea, indigestion, and full quickly.",Gastritis
+"Fatigue, weight gain, dry constipation, and sensitivity to cold.",Hypothyroidism
+"Weakness, dizziness, pale skin, cold extremities, and rapid",Anemia
+"Joint pain and swelling in fingers wrists, worse in the morning, and fatigue.",Rheumatoid Arthritis
+"Low mood for weeks, insomnia, loss of appetite, fatigue, and social",Depression
+"Intense joint pain in the big toe, swelling, and tenderness.",Gout
+"High fever, cough with yellow phlegm, and chest pain when breathing.",Pneumonia
+"Burning when passing urine, lower back pain, and frequent",Urinary Tract Infection
+"Pain in right lower abdomen that worsens with movement, nausea, and",Appendicitis
+"Always hungry, thirsty, and frequent urination for several months.",Type 2 Diabetes
+"rising fever, loss of appetite, stomach pain, and fatigue for ten days.",Typhoid Fever
+"Weakness, dizziness, pale skin, cold extremities, and rapid heartbeat.",Anemia
+"Intense lower back nausea, vomiting, and painful urination.",Kidney Stones
+"Chronic cough, fever the evenings, excessive night sweating, and fatigue.",Tuberculosis
+I get breathless during exercise and have a dry cough and wheezing.,Asthma
+"Depression, unexplained weight gain, hands and feet, and hair thinning.",Hypothyroidism
+"Sudden severe pain, redness, and swelling in the big toe, at night.",Gout
+"Cyclic fever with shivering, muscle pain, fatigue after travel to tropical region.",Malaria
+"painful urination, pelvic pain, and dark colored urine.",Urinary Tract Infection
+"Persistent worry, restlessness, heart palpitations, sweating, and sleeping.",Anxiety Disorder
+"Red irritated eyes with discharge, swollen eyelids, and burning sensation.",Conjunctivitis
+"I am always thirsty, urinate frequently, feel tired, and have tingling my feet.",Type 2 Diabetes
+"Chest tightness, cold sweat, shortness of breath, and pain left shoulder.",Heart Attack
+"Symmetric swelling in hands and feet, morning stiffness lasting over an hour, and fatigue.",Rheumatoid Arthritis
+"Feeling cold all the time, weight gain, hair loss, and",Hypothyroidism
+"Recurring episodes of uncontrolled shaking, loss of consciousness, and confusion.",Epilepsy
+"Joint pain and swelling in fingers and wrists, worse in the morning, and fatigue.",Rheumatoid Arthritis
+"weight gain, dry skin, constipation, and sensitivity to cold.",Hypothyroidism
+"Productive cough, mild breathlessness, and chest discomfort for two",Bronchitis
+"high fever for over a week, abdominal pain, diarrhea, and rose spots on skin.",Typhoid Fever
+"Persistent cough lasting more than three weeks, blood in sputum, night sweats, and weight loss.",Tuberculosis
+"Acute of joint pain in foot, redness, swelling, and extreme tenderness.",Gout
+"Sudden onset fever, headache, muscle pain, and fatigue since yesterday.",Influenza
+"Red irritated eyes discharge, swollen eyelids, and burning sensation.",Conjunctivitis
+"Fever started days ago along with joint pain, sneezing, and loss of appetite.",Influenza
+"High temperature, severe muscle and joint aches, on torso, and headache.",Dengue Fever
+"Pain in weight-bearing joints, stiffness, and reduced mobility in knees and hips.",Osteoarthritis
+"Congestion, sneezing, mild fever, and throat irritation for three days.",Upper Respiratory Infection
+"Recurrent headaches, pounding in the chest, and vision.",Hypertension
+"Unilateral throbbing head pain with nausea, aura, and",Migraine
+"Feeling cold the time, weight gain, hair loss, and depression.",Hypothyroidism
+"Painful swollen joints on sides, prolonged morning stiffness, and fatigue.",Rheumatoid Arthritis
+"Sudden sharp pain starting around the navel moving to lower right fever, nausea.",Appendicitis
+"I have stuffy nose, mild fever, coughing, and watery eyes.",Upper Respiratory Infection
+"I always thirsty, urinate frequently, feel tired, and have tingling in my feet.",Type 2 Diabetes
+"Loss of smell and taste, shortness of breath, and chest tightness since last week.",COVID-19
+"Symmetric joint swelling in hands and feet, morning stiffness lasting over an hour, and fatigue.",Rheumatoid Arthritis
+"Painful urination, lower abdominal pain, urgency, and blood in",Urinary Tract Infection
+"Persistent sadness, loss of interest, fatigue, changes in appetite, and disturbance.",Depression
+"Morning headaches, difficulty concentrating, and occasional nosebleeds.",Hypertension
+"Runny nose, mild sore throat, sneezing, and congestion two days.",Upper Respiratory Infection
+"Pain in right lower abdomen that worsens with movement, nausea, and fever.",Appendicitis
+"Silvery scales on patches of skin, itching, and nail pitting.",Psoriasis
+"tightness, cold sweat, shortness of breath, and pain in left shoulder.",Heart Attack
+"Persistent worry, restlessness, heart palpitations, sweating, and difficulty sleeping.",Anxiety Disorder
+"Episodes of staring blankly, brief loss of awareness, and involuntary movements.",Epilepsy
+"Symmetrical pain, prolonged stiffness in the morning, and mild fever.",Rheumatoid Arthritis
+"Pink eyes, yellow discharge, crusty eyelids in the morning, and itching.",Conjunctivitis
+"Unexplained weight loss, blood, chest pain, and prolonged fever.",Tuberculosis
+"Shortness of breath, whistling sound when breathing, and chest tightness.",Asthma
+"Gradual worsening pain in knees and hips, morning stiffness, and swelling.",Osteoarthritis
+"Jaundice, fatigue, dark urine, abdominal pain, and of appetite.",Hepatitis B
+"Symmetric joint swelling in hands and morning stiffness lasting over an hour, and fatigue.",Rheumatoid Arthritis
+"High temperature, severe muscle and joint aches, rash on torso, and",Dengue Fever
+"Fever, dry cough, body aches, and difficulty for four days.",COVID-19
+"Productive mild breathlessness, and chest discomfort for two weeks.",Bronchitis
+"I have had a persistent dry cough, fever, and fatigue for five days.",COVID-19
+"High severe muscle and joint aches, rash on torso, and headache.",Dengue Fever
+"Congestion, sneezing, mild fever, and throat irritation for days.",Upper Respiratory Infection
+"mood for weeks, insomnia, loss of appetite, fatigue, and social withdrawal.",Depression
+"Painful urination, lower abdominal pain, and blood in urine.",Urinary Tract Infection
+"Fever started two days ago along with joint pain, sneezing, and loss of appetite.",Influenza
+"Recurrent headaches, pounding in the chest, and blurred",Hypertension
+"Intense lower back pain, nausea, vomiting, and painful urination.",Kidney Stones
+"Unexplained weight gain, extreme fatigue, intolerance, and dry skin.",Hypothyroidism
+"worsening joint pain in knees and hips, morning stiffness, and swelling.",Osteoarthritis
+"High fever every 48 hours, chills, and extreme tiredness.",Malaria
+"Sudden chest pain radiating to the arm, of breath, and cold sweat.",Heart Attack
+"Extreme fatigue, pale skin, shortness breath, dizziness, and cold hands.",Anemia
+"Chronic joint cracking sounds, and pain in weight-bearing joints.",Osteoarthritis
+"Persistent cough with mucus, mild fever, and chest discomfort ten days.",Bronchitis
+"Recurring episodes of fever with chills, headache, and nausea.",Malaria
+"Pounding headache, vomiting, sensitivity to light and sound, 8 hours.",Migraine
+"Pounding vomiting, sensitivity to light and sound, lasting 8 hours.",Migraine
+"Joint pain and stiffness in the knees and hips, worse after activity and in the morning.",Osteoarthritis
+"Sudden onset of fever, headache, muscle pain, and fatigue since yesterday.",Influenza
+"Runny nose, mild throat, sneezing, and congestion for two days.",Upper Respiratory Infection
+"Persistent headache, dizziness, vision problems over several weeks.",Hypertension
+"Persistent and worry, restlessness, fatigue, and muscle tension.",Anxiety Disorder
+"Upper abdominal discomfort, belching, nausea, and burning sensation in stomach.",Gastritis
+"I feel exhausted with high temperature, shivering, and a persistent cough.",Influenza
+"I have a stuffy nose, mild fever, coughing, and eyes.",Upper Respiratory Infection
+"Pain weight-bearing joints, stiffness, and reduced mobility in knees and hips.",Osteoarthritis
+"Red scaly patches on the skin, itching, dry cracked skin, and nail changes.",Psoriasis
+"I have had a high fever, body aches, and a dry cough for three",Influenza
+"Jaundice, fatigue, dark urine, abdominal pain, and loss appetite.",Hepatitis B
+"Fatigue, jaundice, nausea, vomiting, and abdominal pain.",Hepatitis B
+"Persistent feeling of emptiness, sleeping, lack of energy, and poor concentration.",Depression
+"Yellow skin, fatigue, loss of appetite, and abdominal pain.",Hepatitis B
+"Sudden crushing chest pain radiating to the left arm, sweating, and shortness of breath.",Heart Attack
+"I need to urinate very often, it burns, and urine smells bad.",Urinary Tract Infection
+"Loss of smell and taste, shortness of breath, and chest tightness since last",COVID-19
+"Abdominal pain starting near navel and shifting right, fever, and",Appendicitis
+"Excessive frequent urination, blurred vision, and slow healing wounds.",Type 2 Diabetes
+"I have a nose, mild fever, coughing, and watery eyes.",Upper Respiratory Infection
+"Frequent painful urination, pelvic pain, and dark colored urine.",Urinary Tract Infection
+"Shortness of breath, mild fever, muscle aches, and headache for three days.",COVID-19
+"Night sweats, loss, persistent productive cough, and loss of appetite.",Tuberculosis
+"Burning when passing urine, lower pain, and frequent urination.",Urinary Tract Infection
+"Gradual joint pain in knees and hips, morning stiffness, and swelling.",Osteoarthritis
+"High temperature, severe muscle and joint aches, rash torso, and headache.",Dengue Fever
+"Chronic plaque-like red scaly skin patches on elbows, knees, scalp.",Psoriasis
+"Persistent sadness, loss of interest, fatigue, changes in appetite, and sleep",Depression
+"Intermittent fever with sweating, headache, and body aches.",Malaria
+"Thick red skin patches with silver scales, itching, and cracked skin.",Psoriasis
+"throbbing headache on one side, nausea, light sensitivity, and visual aura.",Migraine
+"in weight-bearing joints, stiffness, and reduced mobility in knees and hips.",Osteoarthritis
+"Red discharge from eyes, itching, and increased tearing.",Conjunctivitis
+"High fever, productive cough with yellow phlegm, and pain when breathing.",Pneumonia
+"Constant worry, panic attacks, shortness of breath, and trouble sleeping.",Anxiety Disorder
+"Sudden fever, severe headache, pain behind eyes, rash, and joint pain.",Dengue Fever
+"Severe throbbing on one side, nausea, light sensitivity, and visual aura.",Migraine
+"Long-term cough bloody sputum, fever, fatigue, and weight loss.",Tuberculosis
+"Sudden crushing chest pain radiating to the left arm, sweating, and shortness breath.",Heart Attack
+"fever with rigors, sweating, headache, and body aches.",Malaria
+"Unexplained weight coughing blood, chest pain, and prolonged fever.",Tuberculosis
+"Pounding headache, vomiting, sensitivity to light and sound, lasting 8 hours.",Migraine
+"Intense headache with aura, nausea, vomiting, and sensitivity to light.",Migraine
+Sudden onset of joint swelling and pain in the big worse at night.,Gout
+"Severe one-sided headache, nausea, blurred vision, and light",Migraine
+I been coughing up yellow mucus for over a week with a sore chest.,Bronchitis
+"Chronic joint stiffness, cracking sounds, and pain in weight-bearing joints.",Osteoarthritis
+"Difficulty breathing, chills, high temperature, and coughing up mucus.",Pneumonia
+"Abdominal pain starting near and shifting right, fever, and nausea.",Appendicitis
+"Pain in weight-bearing stiffness, and reduced mobility in knees and hips.",Osteoarthritis
+"Recurring episodes of wheezing, chest tightness, and difficulty at night.",Asthma
+"Persistent fear and worry, restlessness, fatigue, and muscle",Anxiety Disorder
+"Sudden sharp pain starting the navel moving to lower right abdomen, fever, nausea.",Appendicitis
+"Red eyes, discharge from eyes, itching, and increased tearing.",Conjunctivitis
+"Step-wise rising fever, loss of appetite, stomach pain, and fatigue for ten days.",Typhoid Fever
+"Unilateral throbbing pain with nausea, aura, and photophobia.",Migraine
+"Feeling hopeless, loss of in activities, fatigue, and difficulty concentrating.",Depression
+"in right lower abdomen that worsens with movement, nausea, and fever.",Appendicitis
+"Stomach pain, nausea, vomiting, and feeling of fullness after small",Gastritis
+"Sudden onset of fever, muscle pain, and fatigue since yesterday.",Influenza
+"Constant worry, panic attacks, shortness of breath, and sleeping.",Anxiety Disorder
+"Persistent cough, high temperature, fatigue, and I recently lost my of smell.",COVID-19
+"Episodes of breathing difficulty, wheezing, and chest pressure by dust.",Asthma
+Severe colicky pain radiating to the lower abdomen and blood in,Kidney Stones
+"Recurrent headaches, pounding in chest, and blurred vision.",Hypertension
+"Burning in the upper abdomen, nausea, bloating, and loss of appetite.",Gastritis
+"Congestion, sneezing, fever, and throat irritation for three days.",Upper Respiratory Infection
+"Productive cough, mild breathlessness, and chest discomfort for two weeks.",Bronchitis
+"feeling of emptiness, difficulty sleeping, lack of energy, and poor concentration.",Depression
+"Pink eyes, yellow discharge, crusty eyelids in the morning, and",Conjunctivitis
+"Excessive thirst, frequent urination, blurred vision, and healing wounds.",Type 2 Diabetes
+"Silvery scales on red patches of skin, itching, and nail pitting.",Psoriasis
+"Persistent headache, dizziness, and problems over several weeks.",Hypertension
+"Chronic cough, fever in evenings, excessive night sweating, and fatigue.",Tuberculosis
+"I am always thirsty, urinate frequently, feel tired, and tingling in my feet.",Type 2 Diabetes
+"Eye watery discharge, itching, and sensitivity to light.",Conjunctivitis
+"Weakness, pallor, rapid heartbeat, headache, and shortness of",Anemia
+"Shortness of breath, mild fever, muscle aches, and for three days.",COVID-19
+"Jaundice, dark urine, abdominal pain, and loss of appetite.",Hepatitis B
+"Sudden chest pain radiating to the left arm, sweating, and shortness of breath.",Heart Attack
+"that comes and goes, chills, nausea, and joint pain.",Malaria
+"Sudden severe pain, redness, and swelling in the big toe, especially at",Gout
+"Low mood for weeks, insomnia, loss of appetite, fatigue, and social withdrawal.",Depression
+"Chronic cough, fever in the evenings, excessive night sweating, and fatigue.",Tuberculosis
+"Intense joint pain in the big toe, warmth, swelling, and",Gout
+"Always tired, pale complexion, dizziness, and difficulty concentrating.",Anemia
+"Chronic cough, in the evenings, excessive night sweating, and fatigue.",Tuberculosis
+Repetitive seizure episodes muscle stiffness and temporary disorientation.,Epilepsy
+"Severe one-sided nausea, blurred vision, and light sensitivity.",Migraine
+"Sudden chest pain radiating to the arm, shortness of breath, and cold",Heart Attack
+"Burning pain in the upper abdomen, nausea, bloating, and loss appetite.",Gastritis
+I get breathless during exercise and have persistent dry cough and wheezing.,Asthma
+"Itchy red patches with silvery scales, dry skin, and stiffness.",Psoriasis
+"Wheezing, productive cough, shortness of breath, and low-grade fever.",Bronchitis
+"Persistent lasting more than three weeks, blood in sputum, night sweats, and weight loss.",Tuberculosis
+"Severe flank pain radiating to the groin, blood in urine, and nausea.",Kidney Stones
+"Constant worry, panic attacks, of breath, and trouble sleeping.",Anxiety Disorder
+"Wheezing, productive cough, shortness of breath, and fever.",Bronchitis
+"Sadness, worthlessness, sleep problems, and loss of interest in hobbies.",Depression
+"Sudden chest pain radiating to the arm, shortness of and cold sweat.",Heart Attack
+"Always hungry, thirsty, fatigued, and frequent urination for several months.",Type 2 Diabetes
+"Frequent headaches, nosebleeds, and feeling flushed with discomfort.",Hypertension
+"Big toe pain that is excruciating, swollen, red, and warm to touch.",Gout
+I get breathless during exercise and have a persistent cough and wheezing.,Asthma
+"fever with shivering, muscle pain, and fatigue after travel to tropical region.",Malaria
+"Sustained high fever for over week, abdominal pain, diarrhea, and rose spots on skin.",Typhoid Fever
+"Sudden pain radiating to the arm, shortness of breath, and cold sweat.",Heart Attack
+"Sharp pain in the side and frequent urination, and blood in urine.",Kidney Stones
+"Pain in right lower that worsens with movement, nausea, and fever.",Appendicitis
+"Unexplained weight gain, extreme fatigue, cold intolerance, and dry skin.",Hypothyroidism
+"Big pain that is excruciating, swollen, red, and warm to touch.",Gout
+Repetitive seizure episodes with muscle stiffness and temporary disorientation.,Epilepsy
+"Weakness, pallor, rapid heartbeat, headache, and shortness breath.",Anemia
+"Burning pain in the upper abdomen, nausea, bloating, and loss of appetite.",Gastritis
+I breathless during exercise and have a persistent dry cough and wheezing.,Asthma
+"Right iliac fossa pain, nausea, and tenderness on palpation.",Appendicitis
+"Severe lower right abdominal fever, loss of appetite, and vomiting.",Appendicitis
+"Painful urination, lower abdominal pain, urgency, and blood urine.",Urinary Tract Infection
+"Intense with aura, nausea, vomiting, and sensitivity to light.",Migraine
+"Sore throat, nasal discharge, mild cough, and headache since",Upper Respiratory Infection
+"Painful urination, lower abdominal pain, urgency, and blood in urine.",Urinary Tract Infection
+"Shortness of breath, whistling sound when breathing, and tightness.",Asthma
+"Episodes of staring brief loss of awareness, and involuntary movements.",Epilepsy
+"Stomach ache after eating, nausea, indigestion, and feeling full quickly.",Gastritis
+"Fatigue, pale nails and skin, shortness of and frequent headaches.",Anemia
+"Episodes of staring blankly, brief loss of awareness, involuntary movements.",Epilepsy
+"Stomach ache after eating, nausea, indigestion, and feeling quickly.",Gastritis
+"Extreme fatigue, pale skin, shortness of breath, and cold hands.",Anemia
+"Stomach nausea, vomiting, and feeling of fullness after small meals.",Gastritis
+"Racing thoughts, nervousness, heart racing, dizziness, and problems.",Anxiety Disorder
+"Pain in joints, stiffness, and reduced mobility in knees and hips.",Osteoarthritis
+"Persistent headache, dizziness, and vision problems over several weeks.",Hypertension
+"Itchy red patches silvery scales, dry skin, and joint stiffness.",Psoriasis
+"Symmetrical joint pain, prolonged stiffness in morning, and mild fever.",Rheumatoid Arthritis
+"Severe lower right abdominal pain, fever, loss of appetite, and",Appendicitis
+"Productive cough, mild breathlessness, and chest discomfort two weeks.",Bronchitis
+"Recurring episodes of with chills, sweating, headache, and nausea.",Malaria
+"Abdominal pain starting near navel and shifting right, fever, and nausea.",Appendicitis
+"Symmetrical joint pain, prolonged in the morning, and mild fever.",Rheumatoid Arthritis
+"Painful swollen joints on both sides, morning stiffness, and fatigue.",Rheumatoid Arthritis
+"Sadness, worthlessness, sleep problems, fatigue, and loss of interest in",Depression
+"Severe chest pressure, nausea, sweating, and pain spreading to jaw and left",Heart Attack
+"Unexplained weight loss, coughing blood, chest pain, and prolonged fever.",Tuberculosis
+"Red patches on the skin, itching, dry cracked skin, and nail changes.",Psoriasis
+"Frequent painful urination, pelvic pain, and dark colored",Urinary Tract Infection
+"Sudden crushing chest pain radiating to the arm, sweating, and shortness of breath.",Heart Attack
+"iliac fossa pain, fever, nausea, and tenderness on palpation.",Appendicitis
+"Long-term cough with sputum, fever, fatigue, and weight loss.",Tuberculosis
+"Chest cold sweat, shortness of breath, and pain in left shoulder.",Heart Attack
+"Episodes of breathing difficulty, wheezing, and chest pressure triggered by dust.",Asthma
+"Stomach pain, nausea, vomiting, and feeling of fullness small meals.",Gastritis
+"Fever that comes and goes, nausea, and joint pain.",Malaria
+"Acute attack of joint pain in foot, redness, swelling, and tenderness.",Gout
+"Intense lower back pain, nausea, vomiting, and painful",Kidney Stones
+"Frequent painful urination, pelvic pain, dark colored urine.",Urinary Tract Infection
+"cough, mild breathlessness, and chest discomfort for two weeks.",Bronchitis
+"Recurring of wheezing, chest tightness, and difficulty breathing at night.",Asthma
+"Acute attack of joint pain in foot, redness, and extreme tenderness.",Gout
+"Persistent worry, restlessness, heart sweating, and difficulty sleeping.",Anxiety Disorder
+"Constant panic attacks, shortness of breath, and trouble sleeping.",Anxiety Disorder
+"I need to urinate very often, it burns, and my urine smells bad.",Urinary Tract Infection
+"Knee pain worsening activity, joint stiffness, and reduced range of motion.",Osteoarthritis
+"Joint pain and swelling fingers and wrists, worse in the morning, and fatigue.",Rheumatoid Arthritis
+"Severe headache, nausea, blurred vision, and light sensitivity.",Migraine
+"Shortness of breath, whistling sound when breathing, and chest",Asthma
+"Fatigue, weight gain, dry skin, constipation, and sensitivity to cold.",Hypothyroidism
+"Headaches at the back of the head, dizziness, vision, and shortness of breath.",Hypertension
+"Gradual worsening joint in knees and hips, morning stiffness, and swelling.",Osteoarthritis
+"Runny nose, mild sore throat, sneezing, and congestion for days.",Upper Respiratory Infection
+"Cough that wont go away, slight fever, and chest tightness.",Bronchitis
+"Thick red skin with silver scales, itching, and cracked skin.",Psoriasis
+"Symmetric joint swelling in and feet, morning stiffness lasting over an hour, and fatigue.",Rheumatoid Arthritis
+"Chronic dry cough, shortness of breath, and especially in cold air.",Asthma
+"Yellow skin and eyes, nausea, fatigue, and right upper abdominal discomfort.",Hepatitis B
+"Silvery scales on red patches of skin, itching, and pitting.",Psoriasis
+"Runny nose, sore throat, sneezing, and congestion for two days.",Upper Respiratory Infection
+"Sudden high fever, severe headache, pain behind eyes, rash, and joint",Dengue Fever
+"Mild cold symptoms: nose, sneezing, light cough, no high fever.",Upper Respiratory Infection
+"Always thirsty, fatigued, and frequent urination for several months.",Type 2 Diabetes
+"Severe cough with sputum, high fever, and I feel very breathless.",Pneumonia
+"Severe flank pain radiating to the groin, blood in urine, and",Kidney Stones
+"High fever every 48 hours, chills, vomiting, and extreme tiredness.",Malaria
+"Severe throbbing headache on one side, nausea, light sensitivity, and visual aura.",Migraine
+"Night sweats, weight persistent productive cough, and loss of appetite.",Tuberculosis
+"Experiencing severe body aches, nose, sore throat, and a temperature of 39C.",Influenza
+"Persistent cough, high temperature, fatigue, and I lost my sense of smell.",COVID-19
+"Loss of smell and taste, shortness of breath, and chest since last week.",COVID-19
+"Sudden high fever, severe headache, pain behind eyes, and joint pain.",Dengue Fever
+"Persistent cough more than three weeks, blood in sputum, night sweats, and weight loss.",Tuberculosis
+"when passing urine, lower back pain, and frequent urination.",Urinary Tract Infection
+"Eye redness, watery itching, and sensitivity to light.",Conjunctivitis
+"joint stiffness, cracking sounds, and pain in weight-bearing joints.",Osteoarthritis
+"urination, lower abdominal pain, urgency, and blood in urine.",Urinary Tract Infection
+"Episodes staring blankly, brief loss of awareness, and involuntary movements.",Epilepsy
+"cough with mucus, mild fever, and chest discomfort for ten days.",Bronchitis
+"Sore throat, nasal discharge, mild cough, and headache since yesterday.",Upper Respiratory Infection
+"Severe flank pain radiating to the blood in urine, and nausea.",Kidney Stones
+"Thick red skin patches with silver scales, itching, and skin.",Psoriasis
+"Persistent sadness, loss of interest, fatigue, changes in appetite, and sleep disturbance.",Depression
+"Eye redness, watery discharge, itching, and sensitivity to light.",Conjunctivitis
+"episodes of fever with chills, sweating, headache, and nausea.",Malaria
+"Inflamed symmetric joints, morning fever, and loss of appetite.",Rheumatoid Arthritis
+"Extreme fatigue, pale skin, shortness of breath, dizziness, cold hands.",Anemia
+"Runny nose, mild sore throat, sneezing, and congestion for two days.",Upper Respiratory Infection
+"Recurring of uncontrolled shaking, loss of consciousness, and confusion.",Epilepsy
+"Red eyes with discharge, swollen eyelids, and burning sensation.",Conjunctivitis
+"Prolonged fever, headache, abdominal cramps, constipation, and weakness.",Typhoid Fever
+"Persistent fear and worry, fatigue, and muscle tension.",Anxiety Disorder
+"Always hungry, thirsty, fatigued, and frequent urination several months.",Type 2 Diabetes
+"hopeless, loss of pleasure in activities, fatigue, and difficulty concentrating.",Depression
+"Burning pain in the upper abdomen, nausea, bloating, loss of appetite.",Gastritis
+Severe colicky pain radiating to the lower abdomen blood in urine.,Kidney Stones
+"Burning sensation when urinating, frequent to urinate, and cloudy urine.",Urinary Tract Infection
+"I have a high body aches, chills, and a dry cough for three days.",Influenza
+"Intense lower back pain, nausea, vomiting, painful urination.",Kidney Stones
+"Chronic joint stiffness, sounds, and pain in weight-bearing joints.",Osteoarthritis
+"Fatigue, pale nails and skin, shortness of breath, and frequent headaches.",Anemia
+"pain starting near navel and shifting right, fever, and nausea.",Appendicitis
+"productive cough, shortness of breath, and low-grade fever.",Bronchitis
+"need to urinate very often, it burns, and my urine smells bad.",Urinary Tract Infection
+"Yellow fatigue, loss of appetite, and right-sided abdominal pain.",Hepatitis B
+"Sudden loss of consciousness, convulsions, and post-ictal confusion.",Epilepsy
+"Gradual worsening joint pain in knees and hips, morning stiffness, and swelling.",Osteoarthritis
+"Prolonged fever, diarrhea, abdominal discomfort, and severe fatigue.",Typhoid Fever
+"Feeling hopeless, loss of pleasure in activities, fatigue, and difficulty",Depression
+"High temperature, severe muscle and joint aches, rash on torso, and headache.",Dengue Fever
+"Wheezing, cough, shortness of breath, and low-grade fever.",Bronchitis
+"Frequent headaches, nosebleeds, and flushed with chest discomfort.",Hypertension
+"Burning sensation when urinating, frequent urge to urinate, and urine.",Urinary Tract Infection
+"Mild cold symptoms: runny nose, sneezing, light cough, no high fever.",Upper Respiratory Infection
+"Upper abdominal discomfort, belching, nausea, and burning sensation stomach.",Gastritis
+"Silvery on red patches of skin, itching, and nail pitting.",Psoriasis
+"I have a stuffy nose, mild fever, coughing, watery eyes.",Upper Respiratory Infection
+"Fever, dry cough, body aches, and difficulty breathing for four",COVID-19
+"sharp pain starting around the navel moving to lower right abdomen, fever, nausea.",Appendicitis
+"I am always thirsty, urinate frequently, feel and have tingling in my feet.",Type 2 Diabetes
+"Severe headache on one side, nausea, light sensitivity, and visual aura.",Migraine
+"Fever that comes and goes, chills, and joint pain.",Malaria
+"Chronic dry cough, shortness of breath, and wheezing in cold air.",Asthma
+"Loss of smell and taste, shortness of and chest tightness since last week.",COVID-19
+"Extreme fatigue, pale skin, shortness of breath, dizziness, and cold hands.",Anemia
+"Frequent painful pelvic pain, and dark colored urine.",Urinary Tract Infection
+"Big toe pain that is excruciating, swollen, and warm to touch.",Gout
+"Persistent restlessness, heart palpitations, sweating, and difficulty sleeping.",Anxiety Disorder
+"Headaches at the back of the head, blurred vision, and shortness of breath.",Hypertension
+"Sudden sharp pain starting around the navel moving to lower abdomen, fever, nausea.",Appendicitis
+"Persistent fear and worry, restlessness, fatigue, and tension.",Anxiety Disorder
+"Red scaly patches on the skin, itching, dry cracked and nail changes.",Psoriasis
+"Episodes of breathing difficulty, wheezing, and chest triggered by dust.",Asthma
+"Mild cold symptoms: runny nose, sneezing, light cough, high fever.",Upper Respiratory Infection
+"Sudden pain, redness, and swelling in the big toe, especially at night.",Gout
+"Shortness of breath, whistling sound when breathing, chest tightness.",Asthma
+"Unexplained weight gain, extreme cold intolerance, and dry skin.",Hypothyroidism
+"Pink eyes, yellow discharge, crusty eyelids in the morning, itching.",Conjunctivitis
+"Mild cold runny nose, sneezing, light cough, no high fever.",Upper Respiratory Infection
+"I feel exhausted a high temperature, shivering, and a persistent cough.",Influenza
+"Night sweats, weight loss, persistent productive cough, and loss of appetite.",Tuberculosis
+"Shortness of breath, mild fever, muscle aches, and headache for days.",COVID-19
+"Sudden onset of joint swelling and pain in the big toe, worse night.",Gout
+"Excessive anxiety, muscle tension, difficulty concentrating, and irritability.",Anxiety Disorder
+"High fever every 48 hours, vomiting, and extreme tiredness.",Malaria
+"sensation when urinating, frequent urge to urinate, and cloudy urine.",Urinary Tract Infection
+"Sore throat, nasal discharge, mild cough, and headache yesterday.",Upper Respiratory Infection
+"Unilateral head pain with nausea, aura, and photophobia.",Migraine
+"Persistent headache, dizziness, and vision problems over several",Hypertension
+Severe colicky pain radiating to the abdomen and blood in urine.,Kidney Stones
+"Inflamed symmetric joints, morning stiffness, fever, loss of appetite.",Rheumatoid Arthritis
+"Painful joints on both sides, prolonged morning stiffness, and fatigue.",Rheumatoid Arthritis
+"Depression, unexplained weight gain, cold hands and feet, and hair",Hypothyroidism
+"Unexplained weight loss, increased hunger, frequent urination, and fatigue.",Type 2 Diabetes
+"Sustained high fever for over a week, abdominal pain, diarrhea, and rose spots on skin.",Typhoid Fever
+"Long-term cough with bloody sputum, fever, fatigue, and weight loss.",Tuberculosis
+"Stomach after eating, nausea, indigestion, and feeling full quickly.",Gastritis
+"Intense pain in the big toe, warmth, swelling, and tenderness.",Gout
+I have been coughing up yellow mucus for over a week with sore chest.,Bronchitis
+"Racing nervousness, heart racing, dizziness, and sleep problems.",Anxiety Disorder
+"I have had a high body chills, and a dry cough for three days.",Influenza
+"Joint pain and stiffness the and hips, worse after activity and in the morning.",Osteoarthritis
+"Persistent cough, fever 38.5C, chest pain, and shortness of breath for a week.",Pneumonia
+"Sustained high fever for over a week, abdominal pain, diarrhea, and rose spots on",Typhoid Fever
+"Persistent cough, high temperature, fatigue, and I recently my sense of smell.",COVID-19
+"Itchy red patches with silvery scales, dry skin, and joint stiffness.",Psoriasis
+"Pain in right lower abdomen that worsens with movement, nausea, fever.",Appendicitis
+"Painful swollen joints on both sides, prolonged morning stiffness, and fatigue.",Rheumatoid Arthritis
+"Persistent feeling of emptiness, difficulty sleeping, lack of energy, and poor",Depression
+"Persistent cough with mucus, mild fever, and chest discomfort for ten days.",Bronchitis
+"throbbing head pain with nausea, aura, and photophobia.",Migraine
+"Intense headache with aura, nausea, vomiting, and sensitivity light.",Migraine
+"Severe flank pain to the groin, blood in urine, and nausea.",Kidney Stones
+"I feel exhausted with a high temperature, shivering, and a persistent cough.",Influenza
+"Chest tightness, cold sweat, shortness of breath, and pain in left shoulder.",Heart Attack
+"Racing thoughts, nervousness, heart dizziness, and sleep problems.",Anxiety Disorder
+"Unexplained loss, increased hunger, frequent urination, and fatigue.",Type 2 Diabetes
+"Sudden high fever, severe headache, pain behind eyes, rash, and joint pain.",Dengue Fever
+"Fatigue, weight dry skin, constipation, and sensitivity to cold.",Hypothyroidism
+"Acute attack of joint pain in foot, swelling, and extreme tenderness.",Gout
+"Unexplained weight extreme fatigue, cold intolerance, and dry skin.",Hypothyroidism
+"Chronic plaque-like red scaly skin patches on elbows, knees, and scalp.",Psoriasis
+"Severe flank pain radiating to the groin, blood urine, and nausea.",Kidney Stones
+"pain and stiffness in the knees and hips, worse after and in the morning.",Osteoarthritis
+"Recurring episodes of uncontrolled shaking, loss of consciousness, confusion.",Epilepsy
+"High fever every hours, chills, vomiting, and extreme tiredness.",Malaria
+"Intense joint pain in the big toe, warmth, swelling, and tenderness.",Gout
+"Itchy patches with silvery scales, dry skin, and joint stiffness.",Psoriasis
+"Congestion, sneezing, mild fever, and throat irritation for three",Upper Respiratory Infection
+"Sudden severe pain, redness, and swelling in big toe, especially at night.",Gout
+"Recurring episodes of shaking, loss of consciousness, and confusion.",Epilepsy
+Severe colicky pain to the lower abdomen and blood in urine.,Kidney Stones
+"I have had a persistent dry cough, mild fever, and fatigue for five days.",COVID-19
+"Severe chest pressure, nausea, sweating, and pain spreading to and left arm.",Heart Attack
+"Inflamed joints, morning stiffness, fever, and loss of appetite.",Rheumatoid Arthritis
+"Night sweats, weight loss, productive cough, and loss of appetite.",Tuberculosis
+"Frequent urination, excessive thirst, numbness in feet, and blurred",Type 2 Diabetes
+"Intermittent fever with rigors, sweating, headache, and body aches.",Malaria
+"Racing thoughts, nervousness, heart racing, dizziness, and sleep problems.",Anxiety Disorder
+"Burning stomach pain, nausea, belching, and dark stools.",Gastritis
+"Sudden of joint swelling and pain in the big toe, worse at night.",Gout
+"Intense headache aura, nausea, vomiting, and sensitivity to light.",Migraine
+"Sudden crushing chest pain radiating to the left arm, and shortness of breath.",Heart Attack
+"Shortness breath, whistling sound when breathing, and chest tightness.",Asthma
+"Wheezing, productive cough, shortness breath, and low-grade fever.",Bronchitis
+"worthlessness, sleep problems, fatigue, and loss of interest in hobbies.",Depression
+"Chest pain on breathing, fever, cough with mucus, extreme fatigue.",Pneumonia
+"Inflamed symmetric joints, morning stiffness, fever, and loss of appetite.",Rheumatoid Arthritis
+"Severe throbbing headache on one side, nausea, light and visual aura.",Migraine
+"Burning sensation when urinating, frequent urge to urinate, and cloudy urine.",Urinary Tract Infection
+"Symmetrical joint pain, prolonged stiffness in the morning, and mild fever.",Rheumatoid Arthritis
+I get breathless during exercise and have a persistent dry cough and wheezing.,Asthma
+"Fever started two days along with joint pain, sneezing, and loss of appetite.",Influenza
+"Difficulty breathing, shaking chills, high temperature, and coughing up mucus.",Pneumonia
+"Cough that wont go away, slight fever, fatigue, and chest tightness.",Bronchitis
+"Unexplained weight loss, hunger, frequent urination, and fatigue.",Type 2 Diabetes
+"Right iliac fossa pain, fever, nausea, tenderness on palpation.",Appendicitis
+I have been coughing up yellow mucus over a week with a sore chest.,Bronchitis
